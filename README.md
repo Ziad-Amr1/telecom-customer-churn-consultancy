@@ -144,5 +144,9 @@ python -c "import json; json.load(open('notebooks/final_submission.ipynb', encod
 
 ---
 
-## 📄 License
-This project is licensed under the [MIT License](LICENSE).
+## 📄 Intellectual Property & Coursework Notice
+
+This repository contains educational coursework developed as part of an applied data consulting curriculum:
+- **Analysis, Notebooks & Presentation**: © 2026 Ziad Amr. All rights reserved.
+- **Assignment Context & Datasets**: Problem statements, assignment guidelines, and original company data records are proprietary to the educational institution and "Company A".
+- **No Open-Source License Granted**: Materials are presented solely for portfolio review and personal demonstration.
